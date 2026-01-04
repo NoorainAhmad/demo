@@ -54,6 +54,9 @@ Drive Shield serves as a centralized platform to manage vehicle insurance polici
 * Update own account credentials/password.
 
 ---
+<img width="1916" height="970" alt="image" src="https://github.com/user-attachments/assets/1c100dbe-c8c1-48f8-b116-75e08395982f" />
+<img width="1919" height="831" alt="image" src="https://github.com/user-attachments/assets/9b62235d-be4c-42db-b92d-bdf15364785e" />
+
 
 ## 🏗️ System Architecture
 
@@ -125,6 +128,7 @@ cd drive-shield
 4.  Access the UI at: `http://localhost:4200`
 
 ---
+
 
 ## 🔐 Security & API
 
