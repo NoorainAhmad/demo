@@ -9,6 +9,7 @@ import java.util.Date;
 import com.driveshield.demo.Util.*;
 import com.driveshield.demo.Bean.*;
 
+//DAO for Admin 
 public class adminDao {
 
 	public boolean insertUnderWriter(UserWriter userWriter) {
@@ -191,6 +192,7 @@ public class adminDao {
 			System.out.println(e.getMessage());
 		}
 		return user;
+
 	}
 
 }
